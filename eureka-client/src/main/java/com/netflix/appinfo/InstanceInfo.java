@@ -325,7 +325,7 @@ public class InstanceInfo {
         public static InstanceStatus toEnum(String s) {
             if (s != null) {
                 try {
-                    return InstanceStatus.valueOf(s.toUpperCase());
+                    return InstanceStatus.valueOf(s.toUpperCase(Locale.ROOT));
                 } catch (IllegalArgumentException e) {
                     // ignore and fall through to unknown
                     logger.debug("illegal argument supplied to InstanceStatus.valueOf: {}, defaulting to {}", s, UNKNOWN);
